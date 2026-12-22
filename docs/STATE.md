@@ -2,8 +2,8 @@
 _Last verified: 2026-11-08 14:45 UTC at c9914eb (tag `submission`)_
 
 **Thesis:** Every hold ends one of two ways: paid through PayPal, or passed to the next buyer.
-**Milestone:** M0–M3 done · **M4 submitted** on Devpost 2026-11-08 (E-040) · **Deadline:** 2026-11-12 20:00 UTC · **Edit lock:** after the deadline, don't edit the repo, video or linked materials until after 21 December (update 47307)
-**Next action:** none required before the results. The demo store looks after itself (D-026); keep Render, Neon, the PayPal sandbox app and the AG key (until 22 Dec) alive. Optional: the user opens the live app once on mobile data.
+**Milestone:** M0–M4 done · **Won: Best Use of AG Grid, 3rd Place ($1,000)**, announced 2026-12-21 (E-042) · claim the prize within 10 days of 2026-12-21
+**Next action:** the user claims the prize on Devpost ("Claim your prizes within 10 days") and returns the Required Forms (likely W-8BEN, payout details). The edit lock ended after 21 December.
 **Blocked on:** nothing.
 
 ## Works (verified this session)
