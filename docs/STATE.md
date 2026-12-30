@@ -3,7 +3,7 @@ _Last verified: 2026-11-08 14:45 UTC at c9914eb (tag `submission`)_
 
 **Thesis:** Every hold ends one of two ways: paid through PayPal, or passed to the next buyer.
 **Milestone:** M0–M4 done · **Won: Best Use of AG Grid, 3rd Place ($1,000)**, announced 2026-12-21 (E-042) · claim the prize within 10 days of 2026-12-21
-**Next action:** the user claims the prize on Devpost ("Claim your prizes within 10 days") and returns the Required Forms (likely W-8BEN, payout details). The edit lock ended after 21 December.
+**Next action:** none. Prize claim submitted 2026-12-22 (Payoneer, W-8BEN; E-043); $700 after US withholding expected within 60 days of the forms. Then withdraw from Payoneer to GTB once its bank check passes.
 **Blocked on:** nothing.
 
 ## Works (verified this session)
